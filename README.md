@@ -21,10 +21,18 @@ A classification model that recommends the right phone plan (**Smart** or **Ultr
 - **Test accuracy: 0.8087**, above the project target of 0.75
 - Dummy baseline: 0.6936, so the model is about 11 percentage points better than guessing
 
+## How to run
+```bash
+pip install -r requirements.txt
+jupyter notebook notebook.ipynb
+```
+The notebook expects the data at `../datasets/users_behavior.csv`. The data belongs to TripleTen, so it isn't included here.
+
 ## Tools
 Python, pandas, scikit-learn, Jupyter Notebook
 
 ## Files
+- `requirements.txt`: Python packages needed
 - `notebook.ipynb`: the full workflow
 
 ---
